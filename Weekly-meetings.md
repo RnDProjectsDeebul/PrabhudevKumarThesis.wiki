@@ -12,3 +12,8 @@ to-do list :
 **16-08-2023 - Meeting..**
 * created github wiki
 * set monthly goals
+
+to-do list :
+* write blog on phonocardiogram and spectrogram with right reference & citations
+* with proper citations conclude statistical results and why frequency domain cut-off in not enough
+* use Snr on VDM sample (Work algorithm) to check whether it works or not
