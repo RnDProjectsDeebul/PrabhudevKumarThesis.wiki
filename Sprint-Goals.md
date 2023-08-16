@@ -3,7 +3,7 @@
 
 ***
 
-Research Questions : 
+### Research Questions : 
 
 1. Why denoising methods like frequency domain filter is not enough for our heartbeat dataset?
 2. What different ways of adding artificial noise to the audio signals.
@@ -16,10 +16,10 @@ Research Questions :
 
 ***
 
-September 15th - 1st month
+### September 15th - 1st month
 
-Goals :
-1. Register thesis                                                                                 - [ ]
-2. Finish RQ. 1 and update report of it                                                            - [ ]
-3. Create artificial noise data                                                                    - [ ]
-4. Train denoising model with human heartbeat data (atleast a trail run)                           - [ ]
+**Goals :**
+- [ ] 1. Register thesis                                                                                 
+- [ ] 2. Finish RQ. 1 and update report of it                                                            
+- [ ] 3. Create artificial noise data                                                                    
+- [ ] 4. Train denoising model with human heartbeat data (atleast a trail run)                           
