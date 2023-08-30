@@ -23,7 +23,7 @@ to-do list :
 
 **30-08-2023 - Meeting..**
 
-to-do list:
+to-do list :
 * what all different denoising methods present (classic)? summarize it. are those available as packages, if yes? run on the data and calculate SNR.
 * what method is used in work? why that particular method?
 * why deep learning instead of those methods?
