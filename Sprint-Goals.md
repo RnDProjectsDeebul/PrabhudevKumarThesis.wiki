@@ -22,4 +22,13 @@
 - [ ] 1. Register thesis                                                                                 
 - [ ] 2. Finish RQ. 1 and update report of it                                                            
 - [ ] 3. Create artificial noise data                                                                    
-- [ ] 4. Train denoising model with human heartbeat data (atleast a trail run)                           
+- [ ] 4. Train denoising model with human heartbeat data (atleast a trail run)    
+
+
+### September 20th - 1st month
+
+**Goals :**
+- [ ] 1. Register thesis                                                                                 
+- [X] 2. Finish RQ. 1 and update report of it                                                            
+- [X] 3. Create artificial noise data                                                                    
+- [X] 4. Train denoising model with human heartbeat data (atleast a trail run)                           
