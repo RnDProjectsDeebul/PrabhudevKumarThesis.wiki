@@ -28,3 +28,12 @@ to-do list :
 * what method is used in work? why that particular method?
 * why deep learning instead of those methods?
 * create noisy dataset and calculate snr of it..
+
+
+
+***
+
+**20-09-2023 - Meeting..**
+
+* spoke about 1st month sprint goals
+* updates goals on github
