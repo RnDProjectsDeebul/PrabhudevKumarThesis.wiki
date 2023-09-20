@@ -28,28 +28,28 @@
 ### September 20th 
 
 **Goals completion:**
-- [ ] 1. Register thesis       
-       * first draft of proposal is ready. Need to send it to both the Professors and register.              
+- [ ] 1. Register thesis       <br>
+       1.1 first draft of proposal is ready. Need to send it to both the Professors and register.              
                                                             
-- [X] 2. Finish RQ. 1 and update report of it 
-       * 2.1 literature survey on different classic methods is done
-       * 2.2 found papers which answer "why deep learning for denoising?"        
+- [X] 2. Finish RQ. 1 and update report of it <br>
+       2.1  literature survey on different classic methods is done <br>
+       2.2 found papers which answer "why deep learning for denoising?"        
                                               
-- [X] 3. Create artificial noise data
-       * 3.1 created method to create artificial datasets                    
+- [X] 3. Create artificial noise data <br>
+       3.1 created method to create artificial datasets                    
                                          
 - [X] 4. Train denoising model with human heartbeat data (atleast a trail run)  
-       * 4.1 ran the code from repository "Robust Deep Learning Framework for Real-Time Denoising of Heart Sound" <br>
-             link to the github = [lunet](https://github.com/ShamsNafisaAli/LU-Net-Heart-Sound-Denoising-/tree/main) <br>
-             paper name = A Robust Deep Learning Framework for Real-Time Denoising of Heart Sound
+       4.1 ran the code from repository "Robust Deep Learning Framework for Real-Time Denoising of Heart Sound" <br>
+       4.2 link to the github = [lunet](https://github.com/ShamsNafisaAli/LU-Net-Heart-Sound-Denoising-/tree/main) <br>
+       4.3 paper name = A Robust Deep Learning Framework for Real-Time Denoising of Heart Sound
 
 ## Oktober 15th - 2nd month
 
 **Goals :**
-- [ ] 1. Register thesis  
-         * add dataset information in the proposal
-         * last date, without fail register for thesis                                                                      
+- [ ] 1. Register thesis  <br>
+        1.1    add dataset information in the proposal         <br>
+        1.2    last date, without fail register for thesis                                                                      
 - [ ] 2. Convert the literature survey into Research Question 1 and document it.                                                           
-- [ ] 3. Understand the code mentioned above and work on 1 or 2 artificial noises 
-         * workflow of the code
-         * select 1 or 2 artificial noise and use it on this code and check the results
+- [ ] 3. Understand the code mentioned above and work on 1 or 2 artificial noises <br>
+         3.1 workflow of the code <br>
+         3.2 select 1 or 2 artificial noise and use it on this code and check the results
