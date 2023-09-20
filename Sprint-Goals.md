@@ -47,9 +47,9 @@
 
 **Goals :**
 - [ ] 1. Register thesis  <br>
-        1.1    add dataset information in the proposal         <br>
-        1.2    last date, without fail register for thesis                                                                      
+        *     add dataset information in the proposal         <br>
+        *    last date, without fail register for thesis                                                                      
 - [ ] 2. Convert the literature survey into Research Question 1 and document it.                                                           
 - [ ] 3. Understand the code mentioned above and work on 1 or 2 artificial noises <br>
-         3.1 workflow of the code <br>
-         3.2 select 1 or 2 artificial noise and use it on this code and check the results
+        * workflow of the code <br>
+         *  select 1 or 2 artificial noise and use it on this code and check the results
