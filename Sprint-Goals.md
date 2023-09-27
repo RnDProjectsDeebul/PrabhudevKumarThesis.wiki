@@ -38,7 +38,7 @@
 - [X] 3. Create artificial noise data <br>
        3.1 created method to create artificial datasets                    
                                          
-- [X] 4. Train denoising model with human heartbeat data (atleast a trail run)  
+- [X] 4. Train denoising model with human heartbeat data (atleast a trail run)  - base paper code
        4.1 ran the code from repository "Robust Deep Learning Framework for Real-Time Denoising of Heart Sound" <br>
        4.2 link to the github = [lunet](https://github.com/ShamsNafisaAli/LU-Net-Heart-Sound-Denoising-/tree/main) <br>
        4.3 paper name = A Robust Deep Learning Framework for Real-Time Denoising of Heart Sound
@@ -48,8 +48,8 @@
 **Goals :**
 - [ ] 1. Register thesis  <br>
         *     add dataset information in the proposal         <br>
-        *    last date, without fail register for thesis                                                                      
+        *     last date, without fail register for thesis                                                                      
 - [ ] 2. Convert the literature survey into Research Question 1 and document it.                                                           
-- [ ] 3. Understand the code mentioned above and work on 1 or 2 artificial noises <br>
-        * workflow of the code <br>
-         *  select 1 or 2 artificial noise and use it on this code and check the results
+- [ ] 3. execute base paper code and check results. check results for 1 or 2 artificial noises. <br>
+        *     try to come up with black diagram/workflow of the code <br>
+        *     select 1 or 2 artificial noise and use it on this code and check the results
